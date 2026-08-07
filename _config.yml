@@ -7,7 +7,8 @@
 
 # Site Settings
 title                    : "Xiangzhao Hao"
-description              : "Research on Multimodal LLMs, Multimodal Retrieval, Unified Understanding-Generation Models, and Visual Reasoning."
+description              : "Research on Unified Multimodal Models, Universal Multimodal Embedding, and Visual Reasoning."
+description_zh           : "研究方向包括 Unified Multimodal Models、Universal Multimodal Embedding 和 Visual Reasoning。"
 repository               : "haoxiangzhao12138/haoxiangzhao12138.github.io"
 google_scholar_stats_use_cdn : False
 
@@ -22,13 +23,16 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Xiangzhao Hao"
+  name_zh          : "郝祥兆"
   avatar           : "images/photo.jpg"
-  bio              : "M.Eng. at the Institute of Automation, Chinese Academy of Sciences"
+  bio              : "Incoming Ph.D. student at Shanghai Jiao Tong University"
+  bio_zh           : "上海交通大学博士研究生"
   location         : "Beijing, China"
+  location_zh      : "北京，中国"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=gkQoX7wAAAAJ"
-  email            : "haoxiangzhao2023@ia.ac.cn"
+  email            : "haoxiangzhao@sjtu.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

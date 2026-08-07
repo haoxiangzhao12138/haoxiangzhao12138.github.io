@@ -3,10 +3,11 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
+        <a href="#" id="language-toggle" class="language-toggle" role="button" aria-label="Switch language"><span class="language-toggle__option language-toggle__option--en">EN</span><span class="language-toggle__divider">/</span><span class="language-toggle__option language-toggle__option--zh">中</span></a>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Xiangzhao Hao's Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me"><span class="lang-content lang-inline lang-en">Xiangzhao Hao's Homepage</span><span class="lang-content lang-inline lang-zh">郝祥兆的个人主页</span></a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"><span class="lang-content lang-inline lang-en">{{ link.title }}</span><span class="lang-content lang-inline lang-zh">{{ link.title_zh | default: link.title }}</span></a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

@@ -1,25 +1,29 @@
 # main links links
 main:
   - title: "About Me"
+    title_zh: "关于我"
     url: "/#about-me"
 
   - title: "News"
+    title_zh: "动态"
     url: "/#-news"
 
-  - title: "Publications"
-    url: "/#-publications"
-
-  - title: "Under Review"
-    url: "/#-under-review"
-
   - title: "Internships"
+    title_zh: "实习经历"
     url: "/#-internships"
 
+  - title: "UMM"
+    title_zh: "UMM"
+    url: "/#unified-multimodal-models"
+
+  - title: "UME"
+    title_zh: "UME"
+    url: "/#universal-multimodal-embedding"
+
   - title: "Educations"
+    title_zh: "教育经历"
     url: "/#-educations"
 
-  - title: "Patents"
-    url: "/#-patents"
-
   - title: "Honors and Awards"
+    title_zh: "荣誉奖励"
     url: "/#-honors-and-awards"

@@ -107,3 +107,117 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.lang-content.lang-zh {
+    display: none;
+}
+
+.lang-content.lang-inline {
+    display: inline;
+}
+
+.lang-content.lang-inline.lang-zh {
+    display: none;
+}
+
+html[data-site-lang="zh"] {
+    .lang-content.lang-en {
+        display: none;
+    }
+
+    .lang-content.lang-zh {
+        display: block;
+    }
+}
+
+html[data-site-lang="zh"] .lang-content.lang-inline.lang-zh {
+    display: inline;
+}
+
+.language-toggle {
+    align-items: center;
+    border: 1px solid #d6d6d6;
+    border-radius: 999px;
+    color: #5f6368;
+    cursor: pointer;
+    display: inline-flex !important;
+    font-size: .78em;
+    font-weight: 600;
+    gap: .22rem;
+    justify-content: center;
+    line-height: 1;
+    min-width: 3.7rem;
+    padding: .28rem .48rem !important;
+    position: absolute;
+    right: 3.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    text-decoration: none;
+    transition: border-color .2s ease, color .2s ease, background-color .2s ease;
+    z-index: 2;
+
+    &:before {
+        display: none !important;
+    }
+}
+
+.greedy-nav {
+    box-sizing: border-box;
+    padding-right: 6.8rem;
+}
+
+.greedy-nav button.hidden + .language-toggle {
+    right: 0;
+}
+
+.language-toggle:hover,
+.language-toggle:focus {
+    background-color: #f8f9fb;
+    border-color: #8da2c8;
+    color: #00369f;
+    outline: none;
+}
+
+.language-toggle__option {
+    color: inherit;
+}
+
+.language-toggle__divider {
+    color: #b5b5b5;
+    font-weight: 400;
+}
+
+.language-toggle[data-current-language="en"] .language-toggle__option--en,
+.language-toggle[data-current-language="zh"] .language-toggle__option--zh {
+    color: #00369f;
+}
+
+@media (max-width: 420px) {
+    .masthead {
+        overflow-x: clip;
+    }
+
+    .greedy-nav .visible-links {
+        display: block;
+        max-width: calc(100vw - 6.6rem);
+        overflow: hidden;
+        white-space: nowrap;
+
+        li {
+            display: inline-block;
+        }
+    }
+
+    .language-toggle {
+        font-size: .72em;
+        min-width: 3.25rem;
+        padding: .24rem .38rem !important;
+        right: 3rem;
+    }
+
+    .greedy-nav {
+        min-width: 220px;
+        min-height: 2rem;
+        padding-right: 6.25rem;
+    }
+}
