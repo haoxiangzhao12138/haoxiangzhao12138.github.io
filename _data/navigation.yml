@@ -20,6 +20,10 @@ main:
     title_zh: "UME"
     url: "/#universal-multimodal-embedding"
 
+  - title: "Other Works"
+    title_zh: "其他工作"
+    url: "/#other-works"
+
   - title: "Educations"
     title_zh: "教育经历"
     url: "/#-educations"

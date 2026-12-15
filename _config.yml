@@ -25,10 +25,10 @@ author:
   name             : "Xiangzhao Hao"
   name_zh          : "郝祥兆"
   avatar           : "images/photo.jpg"
-  bio              : "Incoming Ph.D. student at Shanghai Jiao Tong University"
+  bio              : "Ph.D. student at Shanghai Jiao Tong University"
   bio_zh           : "上海交通大学博士研究生"
-  location         : "Beijing, China"
-  location_zh      : "北京，中国"
+  location         : "Shanghai, China"
+  location_zh      : "上海，中国"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=gkQoX7wAAAAJ"
