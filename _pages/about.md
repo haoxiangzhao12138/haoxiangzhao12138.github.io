@@ -44,6 +44,7 @@ My research focuses on two directions:
 # 🔥 News
 <div class="lang-content lang-en" markdown="1">
 
+- *2026.12*: &nbsp;🎉🎉 Three papers (*"RONA"*, *["HiUni"](https://ernie-research.github.io/HiUni)*, and *"PairReFL"*) were accepted to **ICLR 2027**!
 - *2026.12*: &nbsp;🎉🎉 Our paper *["CLEAR"](https://haoxiangzhao12138.github.io/CLEAR/)* was accepted to **AAAI 2027**!
 - *2026.10*: &nbsp;🎉🎉 Our paper *"UniFGVC"* was accepted to **IEEE Transactions on Multimedia (TMM)**!
 - *2026.09*: &nbsp; Joined **Shanghai Jiao Tong University** as a Ph.D. student through a joint-training program with **Shanghai Innovation Institute**.
@@ -56,6 +57,7 @@ My research focuses on two directions:
 </div>
 <div class="lang-content lang-zh" markdown="1">
 
+- *2026.12*: &nbsp;🎉🎉 论文 *"RONA"*、*["HiUni"](https://ernie-research.github.io/HiUni)* 和 *"PairReFL"* 共 3 篇被 **ICLR 2027** 录用！
 - *2026.12*: &nbsp;🎉🎉 论文 *["CLEAR"](https://haoxiangzhao12138.github.io/CLEAR/)* 被 **AAAI 2027** 录用！
 - *2026.10*: &nbsp;🎉🎉 论文 *"UniFGVC"* 被 **IEEE Transactions on Multimedia (TMM)** 录用！
 - *2026.09*: &nbsp; 加入**上海交通大学**攻读博士学位，与**上海创智学院**联培。
@@ -112,6 +114,52 @@ My research focuses on two directions:
 
 - 研究 degraded images 场景下的 generation-assisted understanding，使 unified multimodal models 能够自适应判断何时恢复视觉证据、何时直接回答，并构建覆盖 6 大基准的 **MMD-Bench**。
 - 设计 Latent Representation Bridge 和 Interleaved GRPO，将 visual generation 与退化条件下的 answer correctness 深度打通。
+
+</div>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/hiuni.png' alt="HiUni" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[HiUni: Harmonizing Understanding and Generation in Shared Visual Space](https://arxiv.org/abs/2611.26107)
+
+ERNIE Team, Baidu Inc. — *Core Contributors*: Jiahao Hu, Jingdong Du, Yichen Zhang, Yi Song; *Contributors* (alphabetical): Jiaxin Niu, Ruihang Li, **Xiangzhao Hao**, Yiqian Zhang, Yong Huang, Zefeng Zhang, Zheyuan Gu; *Project Lead*: Zhenyu Zhang; *Advisor*: Shuohuan Wang
+
+[**Project**](https://ernie-research.github.io/HiUni)
+
+<div class="lang-content lang-en" markdown="1">
+
+- Explores extending a pretrained VLM into a unified multimodal model by sharing the same language-aligned ViT and dense Transformer backbone across understanding, generation, and editing.
+- Introduces a Pixel Diffusion Head and a lightweight **HiGate** residual pathway to preserve fine-grained spatial details, maintaining VLM understanding while delivering competitive generation and editing.
+
+</div>
+<div class="lang-content lang-zh" markdown="1">
+
+- 探索在理解、生成与编辑之间完全共享同一套语言对齐 ViT 与稠密 Transformer 骨干的统一架构，将任务特定计算收敛至输出阶段。
+- 提出 Pixel Diffusion Head 与轻量残差通路 **HiGate** 补充细粒度空间线索，在保持原 VLM 理解能力的同时取得有竞争力的生成与编辑性能。
+
+</div>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/pairrefl.png' alt="PairReFL" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+PairReFL: Pairwise Reward Feedback Learning for Diffusion Models
+
+Ruihang Li, Leigang Qu, **Xiangzhao Hao**, Wenjie Wang
+
+<div class="lang-content lang-en" markdown="1">
+
+- Proposes **PairReFL**, replacing pointwise scalar reward maximization with a differentiable pairwise comparison against a peer image sampled from the current model so the comparison reference adapts as the diffusion model learns.
+- Reduces visual-quality comparison error by **62%** relative to pointwise reward models, outperforming pointwise ReFL by up to **1.1%** and the strongest policy-gradient baseline by up to **3.7%** across four human-preference metrics.
+
+</div>
+<div class="lang-content lang-zh" markdown="1">
+
+- 提出 **PairReFL**，以与当前模型动态采样同伴图像的可微成对比较替代逐点标量奖励最大化，有效抑制扩散模型偏好对齐中的 reward hacking。
+- 可微成对奖励模型将视觉质量比较错误率降低 **62%**，在四项人类偏好指标上较逐点 ReFL 提升最高 **1.1%**、较最强策略梯度基线提升最高 **3.7%**。
 
 </div>
 </div>
@@ -189,30 +237,6 @@ Yiqian Zhang\*, **Xiangzhao Hao\***, Yi Song\*, Yichen Zhang\*, Zhenyu Zhang, Sh
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv 2026</div><img src='images/hiuni.png' alt="HiUni" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[HiUni: Harmonizing Understanding and Generation in Shared Visual Space](https://arxiv.org/abs/2611.26107)
-
-Jiahao Hu, Jingdong Du, Yichen Zhang, Yi Song, Zhenyu Zhang, Jiaxin Niu, Ruihang Li, **Xiangzhao Hao**, Yiqian Zhang, Yong Huang, Zefeng Zhang, Zheyuan Gu, Shuohuan Wang
-
-[**Project**](https://ernie-research.github.io/HiUni)
-
-<div class="lang-content lang-en" markdown="1">
-
-- Explores extending a pretrained VLM into a unified multimodal model by sharing the same language-aligned ViT and dense Transformer backbone across understanding, generation, and editing.
-- Introduces a Pixel Diffusion Head and a lightweight **HiGate** residual pathway to preserve fine-grained spatial details, maintaining VLM understanding while delivering competitive generation and editing.
-
-</div>
-<div class="lang-content lang-zh" markdown="1">
-
-- 探索在理解、生成与编辑之间完全共享同一套语言对齐 ViT 与稠密 Transformer 骨干的统一架构，将任务特定计算收敛至输出阶段。
-- 提出 Pixel Diffusion Head 与轻量残差通路 **HiGate** 补充细粒度空间线索，在保持原 VLM 理解能力的同时取得有竞争力的生成与编辑性能。
-
-</div>
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--review">Under Review</div><img src='images/dyneyes.png' alt="DynEyes" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -260,6 +284,28 @@ Zheyuan Gu, Ruihang Li, Yong Huang, Yiqian Zhang, **Xiangzhao Hao**, Jiaxin Niu,
 <span class='anchor' id='universal-multimodal-embedding'></span>
 
 # 🔎 Universal Multimodal Embedding (UME)
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/rona.png' alt="RONA" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+RONA: Rotation and Noise-Aware Absorption for Low-Bit Universal Multimodal Embedding
+
+**Xiangzhao Hao\*** (Co-First Author), et al.
+
+<div class="lang-content lang-en" markdown="1">
+
+- Investigates W4A4 post-training quantization collapse in universal multimodal embedding across 78 MMEB-V2 tasks, showing that preserving retrieval geometry requires accounting for activation quantization noise.
+- Proposes **RONA**, combining function-preserving rotations, a group-aligned noise-aware safe subspace, and per-layer continuous absorption; achieves **73.55** at W4A4 (**+3.65** over the strongest PTQ baseline, retaining **94.4%** of FP performance) and **+6.20 / +2.29** gains on two 2B backbones.
+
+</div>
+<div class="lang-content lang-zh" markdown="1">
+
+- 面向 78 项 MMEB-V2 任务系统剖析通用多模态嵌入在 W4A4 低比特量化下的崩溃机理，揭示需在激活量化噪声下显式保护检索空间几何。
+- 提出 **RONA**，融合保函数旋转、分组对齐的量化噪声安全子空间与逐层连续吸收校准；W4A4 达到 **73.55**（超最强 PTQ 基线 **+3.65**，保留 **94.4%** 全精度性能），在两个 2B 骨干上分别提升 **+6.20 / +2.29**。
+
+</div>
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026</div><img src='images/plume.png' alt="PLUME" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -379,7 +425,7 @@ Tianyu Yang, Chenwei He, **Xiangzhao Hao**, Tianyue Wang, Jiarui Guo, Haiyun Guo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--review">Under Review</div><img src='images/trace.png' alt="TRACE" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv 2026</div><img src='images/trace.png' alt="TRACE" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [TRACE: Task-Adaptive Reasoning and Representation Learning for Universal Multimodal Retrieval](https://arxiv.org/abs/2603.02929)
