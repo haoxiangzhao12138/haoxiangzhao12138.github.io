@@ -21,7 +21,7 @@ redirect_from:
 
 # 📄 About Me
 
-I am a Ph.D. student at the School of Artificial Intelligence, **Shanghai Jiao Tong University**, in a joint-training program with **Shanghai Innovation Institute**, supervised by [Prof. Junchi Yan](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi). Before that, I received my master's degree from the **Institute of Automation, Chinese Academy of Sciences (CASIA)**, where I worked in the **National Laboratory of Pattern Recognition**, supervised by [Prof. Haiyun Guo](https://people.ucas.edu.cn/~haiyun.guo) and under the leadership of [Prof. Jinqiao Wang](https://people.ucas.ac.cn/~jinqiaowang).
+I am a Ph.D. student at the School of Artificial Intelligence, **Shanghai Jiao Tong University**, in a joint-training program with **Shanghai Innovation Institute**, supervised by [Prof. Junchi Yan](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi). Before that, I received my master's degree from the **Institute of Automation, Chinese Academy of Sciences (CASIA)**, where I worked in the **National Laboratory of Pattern Recognition**, supervised by [Assoc. Prof. Haiyun Guo](https://people.ucas.edu.cn/~haiyun.guo) and under the leadership of [Prof. Jinqiao Wang](https://people.ucas.ac.cn/~jinqiaowang).
 
 My research focuses on two directions:
 - **Unified Multimodal Models (UMM)**: unified multimodal models that unify visual understanding, generation, and editing—including generation-assisted reasoning (spatial reasoning, degraded image understanding, dynamic-resolution reasoning), pixel-space visual generation, visual-history consistency, and spatially grounded text-to-image evaluation.
@@ -33,7 +33,7 @@ My research focuses on two directions:
 
 # 📄 关于我
 
-我目前是**上海交通大学**人工智能学院博士研究生，与**上海创智学院**联培，导师为[严骏驰教授](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi)。此前，我在**中国科学院自动化研究所（CASIA）模式识别国家重点实验室**获得硕士学位，导师为[郭海云教授](https://people.ucas.edu.cn/~haiyun.guo)，并在[王金桥教授](https://people.ucas.ac.cn/~jinqiaowang)指导下开展科研工作。
+我目前是**上海交通大学**人工智能学院博士研究生，与**上海创智学院**联培，导师为[严骏驰教授](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/yanjunchi)。此前，我在**中国科学院自动化研究所（CASIA）模式识别国家重点实验室**获得硕士学位，导师为[郭海云副教授](https://people.ucas.edu.cn/~haiyun.guo)，并在[王金桥教授](https://people.ucas.ac.cn/~jinqiaowang)指导下开展科研工作。
 
 我的研究主要围绕两个方向：
 - **Unified Multimodal Models (UMM)**：研究融合理解、生成与编辑的 unified multimodal models，重点关注生成辅助推理（spatial reasoning、degraded image understanding、dynamic-resolution reasoning）、pixel-space visual generation、多轮视觉历史一致性以及 spatially grounded text-to-image evaluation。
@@ -168,7 +168,7 @@ Ruihang Li, Leigang Qu, **Xiangzhao Hao**, Wenjie Wang
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/cooper.png' alt="COOPER" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[COOPER: A Unified Model for Cooperative Perception and Reasoning in Spatial Intelligence](https://arxiv.org/abs/2512.04563v2)
+[COOPER: A Unified Model for Cooperative Perception and Reasoning in Spatial Intelligence](https://arxiv.org/abs/2512.04563)
 
 Zefeng Zhang\*, **Xiangzhao Hao\***, Hengzhu Tang, Zhenyu Zhang, Jiawei Sheng, Xiaodong Li, Zhenyang Li, Li Gao, Daiting Shi, Dawei Yin, Tingwen Liu
 
@@ -382,7 +382,7 @@ Tianyue Wang, Leigang Qu, Tianyu Yang, **Xiangzhao Hao**, Yifan Xu, Haiyun Guo, 
 
 [ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval](https://arxiv.org/abs/2602.01639)
 
-Tianyu Yang, Chenwei He, **Xiangzhao Hao**, Tianyue Wang, Jiarui Guo, Haiyun Guo, Leigang Qu, Jinqiao Wang, Tat-Seng Chua
+Tianyu Yang, Chenwei He, **Xiangzhao Hao**, Tianyue Wang, Jiarui Guo, Haiyun Guo, Leigang Qu, Tat-Seng Chua, Jinqiao Wang
 
 [**Code**](https://github.com/RemRico/Recall)
 
@@ -473,7 +473,7 @@ Shijie Wang\*, **Xiangzhao Hao\***, Yueti Li, Guangyu Cao, Xinyu Tang, Haiyun Gu
 
 # 🌐 Other Works
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--review">Under Review</div><img src='images/ttc.png' alt="TTC" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv 2026</div><img src='images/ttc.png' alt="TTC" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Test-Time Curriculum for Open-Set AIGC Detection](https://arxiv.org/abs/2608.00559)
@@ -563,12 +563,12 @@ Linhao Yu\*, Tianmeng Yang\*, Siyu Ding\*, Renren Jin, Naibin Gu, **Xiangzhao Ha
 </div>
 </div>
 
-# 📖 Educations
+# 📖 Education
 <div class="lang-content lang-en" markdown="1">
 
 - *2026.09 - Present*, Ph.D. student, School of Artificial Intelligence, **Shanghai Jiao Tong University**; joint-training program with **Shanghai Innovation Institute**.
 - *2023.09 - 2026.06*, M.Eng. in Artificial Intelligence, Institute of Automation, **University of Chinese Academy of Sciences**. GPA: 3.76/4.00.
-- *2019.09 - 2023.06*, B.Eng. in Computer Science and Technology, School of Intelligence and Computing, **Tianjin University**. Ranked 6/139, GPA: 3.87/4.00.
+- *2019.09 - 2023.06*, B.Eng. in Computer Science and Technology, College of Intelligence and Computing, **Tianjin University**. Ranked 6/139, GPA: 3.87/4.00.
 
 </div>
 <div class="lang-content lang-zh" markdown="1">
@@ -584,13 +584,13 @@ Linhao Yu\*, Tianmeng Yang\*, Siyu Ding\*, Renren Jin, Naibin Gu, **Xiangzhao Ha
 
 - *2026* &nbsp; **CVPR 2026 Compute Transparency Champion** award for *COOPER*
 - *2025.10* &nbsp; First Place and Individual Excellence Award, Beijing Zhongguancun Academy Hackathon
-- *2024.06* &nbsp; UCAS Outstanding Student (三好学生) and Excellent Student Leader (优秀学生干部)
-- *2023.09* &nbsp; [Second Prize in the National Final of the Loongson Cup (National Student Computer System Capability Challenge)](https://www.nscscc.com/)
+- *2024.06* &nbsp; UCAS Merit Student and Excellent Student Leader
+- *2023.08* &nbsp; [Second Prize in the National Final of the 7th Loongson Cup (National Student Computer System Capability Challenge)](https://www.nscscc.com/)
 - *2023.07* &nbsp; [Huawei MindSpore Scholarship](https://edu.hicomputing.huawei.com/AIeducationbase)
-- *2023.06* &nbsp; Tianjin Outstanding Graduate (天津市优秀毕业生), Tianjin University Outstanding Student
-- *2023.03* &nbsp; **Meritorious Winner** (一等奖), Mathematical Contest in Modeling (MCM/ICM)
-- *2022.11* &nbsp; Silver Award, 7th China Internet+ Innovation and Entrepreneurship Competition (Tianjin)
-- *2022.09* &nbsp; Second Prize, North China Five-Province Computer Application Competition
+- *2023.06* &nbsp; Tianjin Outstanding Graduate, Tianjin University Merit Student
+- *2022* &nbsp; **Meritorious Winner**, Mathematical Contest in Modeling (MCM/ICM)
+- *2021.12* &nbsp; Silver Award, 7th China International "Internet+" Innovation and Entrepreneurship Competition (Tianjin)
+- *2021.11* &nbsp; Second Prize, North China Five-Province Computer Application Competition
 
 </div>
 <div class="lang-content lang-zh" markdown="1">
@@ -598,11 +598,11 @@ Linhao Yu\*, Tianmeng Yang\*, Siyu Ding\*, Renren Jin, Naibin Gu, **Xiangzhao Ha
 - *2026* &nbsp; *COOPER* 获得 **CVPR 2026 Compute Transparency Champion** award
 - *2025.10* &nbsp; 北京中关村学院黑客马拉松第一名、个人优胜奖
 - *2024.06* &nbsp; 中国科学院大学三好学生、优秀学生干部
-- *2023.09* &nbsp; [龙芯杯全国大学生计算机系统能力培养大赛全国总决赛二等奖](https://www.nscscc.com/)
+- *2023.08* &nbsp; [第七届龙芯杯全国大学生计算机系统能力培养大赛全国总决赛二等奖](https://www.nscscc.com/)
 - *2023.07* &nbsp; [Huawei MindSpore Scholarship](https://edu.hicomputing.huawei.com/AIeducationbase)
-- *2023.06* &nbsp; 天津市优秀毕业生、天津大学优秀学生
-- *2023.03* &nbsp; Mathematical Contest in Modeling (MCM/ICM) **Meritorious Winner**
-- *2022.11* &nbsp; 第七届中国国际“互联网+”大学生创新创业大赛天津赛区银奖
-- *2022.09* &nbsp; 华北五省大学生计算机应用大赛二等奖
+- *2023.06* &nbsp; 天津市优秀毕业生、天津大学三好学生
+- *2022* &nbsp; 美国大学生数学建模竞赛（MCM/ICM）**Meritorious Winner**
+- *2021.12* &nbsp; 第七届中国国际“互联网+”大学生创新创业大赛天津赛区银奖
+- *2021.11* &nbsp; 华北五省（市、自治区）及港澳台大学生计算机应用大赛本科组二等奖
 
 </div>
